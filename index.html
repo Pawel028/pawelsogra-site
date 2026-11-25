@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawel Sogra | Freelance Data Scientist: Predictive Modelling, GenAI & Agentic AI</title>
+<meta name="theme-color" content="#0f1b2d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f1b2d%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23fff%27%3EPS%3C/text%3E%3Ccircle cx=%2750%27 cy=%2716%27 r=%275%27 fill=%27%23c8553d%27/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pawel Sogra | Freelance Data Scientist">
+<meta property="og:description" content="Predictive modelling, GenAI and agentic AI for life sciences and UK financial services. Try the live demos.">
+<meta name="description" content="Independent data scientist helping life sciences and UK financial services teams ship predictive models, GenAI and agentic AI systems that are accurate, explainable and regulator-ready.">
+<style>
+:root{
+  --ink:#0f1b2d; --ink2:#44536a; --bg:#fbfaf7; --card:#ffffff; --line:#e4e1d8;
+  --navy:#0f1b2d; --accent:#c8553d; --accent2:#1f6f78; --soft:#f1eee6;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:14px}
+h3{font-size:1.2rem;margin-bottom:8px}
+.eyebrow{font:600 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:block}
+section{padding:84px 0}
+.lead{font-size:1.1rem;color:var(--ink2);max-width:640px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.15rem;text-decoration:none}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:.92rem;color:var(--ink2)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;background:var(--accent);color:#fff!important;font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;transition:.15s}
+.btn:hover{background:#b0432d}
+.btn.ghost{background:transparent;color:var(--ink)!important;border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff!important}
+@media(max-width:760px){nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{padding:96px 0 80px;background:
+  radial-gradient(900px 400px at 85% -10%,rgba(31,111,120,.13),transparent 60%),var(--bg)}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.8rem);max-width:820px;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin-bottom:32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px}
+.chip{font-size:.85rem;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink2)}
+
+/* strip */
+.strip{background:var(--navy);color:#fff;padding:34px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+.strip b{display:block;font-family:var(--serif);font-size:1.25rem;margin-bottom:2px}
+.strip span{font-size:.88rem;color:#b9c4d4}
+
+/* cards */
+.grid{display:grid;gap:22px;margin-top:40px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px}
+.card p{color:var(--ink2);font-size:.97rem}
+.card ul{margin:14px 0 0 18px;color:var(--ink2);font-size:.92rem}
+.card li{margin-bottom:5px}
+.num{font-family:var(--serif);font-size:1.6rem;color:var(--accent);display:block;margin-bottom:8px}
+.alt{background:var(--soft)}
+
+/* industries */
+.ind{border-left:4px solid var(--accent2)}
+.ind.fin{border-left-color:var(--accent)}
+
+/* work */
+.tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);margin-bottom:10px}
+.outcome{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink)}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start}
+.photo{aspect-ratio:4/5;border-radius:10px;background:linear-gradient(135deg,var(--navy),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:4rem}
+@media(max-width:760px){.about{grid-template-columns:1fr}.photo{max-width:260px}}
+.about p{margin-bottom:16px;color:var(--ink2)}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--ink2);max-width:760px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#b9c4d4}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:10px}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+form{display:grid;gap:14px}
+label{font-size:.82rem;color:#b9c4d4;display:block;margin-bottom:5px}
+input,textarea,select{width:100%;padding:12px 14px;border-radius:6px;border:1px solid #33425a;background:#16253a;color:#fff;font:inherit}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.links a{display:block;color:#fff;margin-bottom:10px;text-decoration:none;border-bottom:1px solid #33425a;padding-bottom:10px}
+.links a:hover{color:var(--accent)}
+footer{padding:28px 0;font-size:.85rem;color:var(--ink2);text-align:center;border-top:1px solid var(--line)}
+
+/* polish */
+:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;z-index:20}
+.skip:focus{left:12px}
+.card{transition:box-shadow .2s,transform .2s,border-color .2s}
+.card:hover{box-shadow:0 10px 28px rgba(15,27,45,.08);border-color:#d6d2c6}
+nav a.active{color:var(--ink);font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:.88rem;color:var(--ink2)}
+.trust b{color:var(--ink);font-weight:600}
+.demo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:40px}
+@media(max-width:820px){.demo-grid{grid-template-columns:1fr}}
+.demo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.shot{display:block;position:relative;background:#e9e6dc;border-bottom:1px solid var(--line)}
+.shot::before{content:"";display:block;height:26px;background:#eceae2;border-bottom:1px solid var(--line);
+  background-image:radial-gradient(circle,#d9786a 4px,transparent 5px),radial-gradient(circle,#e3b85c 4px,transparent 5px),radial-gradient(circle,#7bbf8a 4px,transparent 5px);
+  background-repeat:no-repeat;background-size:12px 12px;background-position:14px 7px,32px 7px,50px 7px}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.demo .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.demo h3{margin-bottom:6px}
+.demo .body>p{margin-bottom:14px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.stack span{font-size:.74rem;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--ink2);border:1px solid var(--line)}
+.demo .actions{margin-top:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.demo .actions small{color:var(--ink2);font-size:.8rem}
+.btn.sm{padding:10px 18px;font-size:.9rem}
+.note{margin-top:28px;font-size:.86rem;color:var(--ink2);max-width:820px;padding:14px 18px;background:var(--soft);border-radius:8px;border:1px solid var(--line)}
+footer .flinks{margin-top:8px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+footer .flinks a{color:var(--ink2);text-decoration:none}
+footer .flinks a:hover{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}}
+
+.ribbon{position:absolute;top:36px;left:12px;z-index:2;background:var(--accent2);color:#fff;font:600 .68rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.could{margin:0 0 16px;padding:12px 14px;background:#f6faf9;border-left:3px solid var(--accent2);border-radius:0 6px 6px 0;font-size:.9rem;color:var(--ink)}
+.could b{color:var(--accent2)}
+.demo-cta{margin-top:34px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.demo-cta span{color:var(--ink2);font-size:1rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Pawel Sogra","jobTitle":"Freelance Data Scientist","email":"mailto:pawelsogra10@gmail.com","sameAs":["https://www.linkedin.com/in/pawel-sogra-0468b914/"],"knowsAbout":["Predictive modelling","Generative AI","Agentic AI","Healthcare analytics","Credit risk"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap"><nav>
+    <a class="logo" href="#top">Pawel Sogra<span>.</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#demos">Live demos</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn" href="#contact">Book a call</a></li>
+    </ul>
+  </nav></div>
+</header>
+
+<main id="main"><span id="top"></span>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Freelance Data Scientist &middot; Available for new engagements</span>
+    <h1>Predictive models and AI agents that <em>work in production</em>, and stand up to regulators.</h1>
+    <p class="lead">I help life sciences and UK financial services teams turn data into decisions: from predictive modelling and analytics to GenAI and agentic AI systems that are accurate, explainable and built with compliance in mind.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Discuss your project</a>
+      <a class="btn ghost" href="#demos">Try the live demos</a>
+    </div>
+    <div class="chips">
+      <span class="chip">Predictive modelling</span><span class="chip">Analytics &amp; MI</span>
+      <span class="chip">Generative AI</span><span class="chip">Agentic AI</span>
+      <span class="chip">Life sciences</span><span class="chip">FCA-regulated firms</span>
+    </div>
+    <div class="trust">
+      <span><b>MSc</b> Applied Statistics, IIT Bombay</span>
+      <span><b>Certified</b> Prompt Engineer</span>
+      <span><b>Ex</b> Optum Global Solutions</span>
+      <span><b>Remote</b> with UK and global teams</span>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div><b>9 years</b><span>in data science &amp; AI</span></div>
+  <div><b>70%</b><span>lower SQL execution plan cost</span></div>
+  <div><b>80%</b><span>faster response with GenAI chatbot</span></div>
+  <div><b>30%</b><span>faster underwriting decisions</span></div>
+</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Services</span>
+    <h2>Four ways I can help</h2>
+    <p class="lead">Engagements range from a two-week proof of concept to embedded, multi-month delivery alongside your team.</p>
+    <div class="grid g2">
+      <div class="card"><span class="num">01</span><h3>Predictive modelling</h3>
+        <p>Risk, propensity, churn, demand and outcome models, built with rigorous validation and monitored after launch.</p>
+        <ul><li>Credit risk, affordability and collections models</li><li>Customer and patient-level outcome prediction</li><li>Model validation, drift monitoring, documentation</li></ul></div>
+      <div class="card"><span class="num">02</span><h3>Analytics &amp; insight</h3>
+        <p>Turning messy operational data into clear answers, dashboards and decisions your leadership can act on.</p>
+        <ul><li>KPI frameworks and management information</li><li>Customer outcomes and conduct analytics</li><li>Experiment design and causal analysis</li></ul></div>
+      <div class="card"><span class="num">03</span><h3>Generative AI</h3>
+        <p>Practical LLM applications grounded in your own data: retrieval, summarisation, extraction and copilots with proper guardrails.</p>
+        <ul><li>RAG over policies, contracts and clinical or scientific text</li><li>Document intelligence and automated review</li><li>Evaluation, safety and hallucination controls</li></ul></div>
+      <div class="card"><span class="num">04</span><h3>Agentic AI</h3>
+        <p>Multi-step AI agents that use tools, follow your processes and keep a human in the loop where it matters.</p>
+        <ul><li>Workflow automation with auditable decision trails</li><li>Agent design, orchestration and testing</li><li>AI governance aligned to regulatory expectations</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="industries" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Industries</span>
+    <h2>Where my experience runs deepest</h2>
+    <div class="grid g2">
+      <div class="card ind"><h3>Life sciences</h3>
+        <p>Most of my career has been in healthcare and life sciences analytics. I'm comfortable with the data, the terminology and the validation standards the sector demands, and I know how to communicate with scientific and clinical stakeholders.</p></div>
+      <div class="card ind fin"><h3>UK financial services</h3>
+        <p>I work with a practical understanding of the FCA framework: Consumer Duty, SM&amp;CR, AML and financial crime compliance, and consumer credit regulation, so models and AI systems are designed to be defensible from day one.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+    <span class="eyebrow">How I work</span>
+    <h2>A simple, transparent process</h2>
+    <div class="grid g3">
+      <div class="card"><span class="num">1</span><h3>Scope</h3><p>A short call to understand the business problem, data and constraints. You get a clear proposal with fixed scope or day-rate options.</p></div>
+      <div class="card"><span class="num">2</span><h3>Prove</h3><p>Fast prototype on your data to show what's feasible and what value looks like, before large commitment.</p></div>
+      <div class="card"><span class="num">3</span><h3>Deliver &amp; hand over</h3><p>Production-ready code, documentation and training so your team owns the result, with no black boxes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Selected work</span>
+    <h2>Measurable results from real projects</h2>
+    <p class="lead">Examples from enterprise engagements. Client details are confidential, so projects are summarised and anonymised.</p>
+    <div class="grid g3">
+      <div class="card"><span class="tag">Agentic AI &middot; Data engineering</span>
+        <h3>AI agent that optimises Oracle SQL</h3>
+        <p><b>Problem:</b> Slow, expensive database queries were tuned by hand.</p>
+        <p style="margin-top:10px"><b>Approach:</b> Built an agent that reads query plans and table statistics, finds inefficient joins, missing indexes and full table scans, and proposes optimised queries with a side-by-side cost comparison.</p>
+        <div class="outcome"><b>Result:</b> 70% lower average execution plan cost.<br><small>Agentic AI framework &middot; Oracle SQL &middot; EXPLAIN PLAN</small></div></div>
+      <div class="card"><span class="tag">Generative AI &middot; Customer service</span>
+        <h3>Document Q&amp;A chatbot for call-centre agents</h3>
+        <p><b>Problem:</b> Agents spent too long searching PDF documents to answer member queries.</p>
+        <p style="margin-top:10px"><b>Approach:</b> Built and deployed a retrieval chatbot on Azure with GPT-4 and text embeddings, tuned search and filtering, and added Snowflake cloud storage for data processing.</p>
+        <div class="outcome"><b>Result:</b> 80% reduction in response time for agent queries.<br><small>Azure AI Search &middot; Document Intelligence &middot; GPT-4 &middot; Snowflake</small></div></div>
+      <div class="card"><span class="tag">Predictive modelling &middot; Healthcare</span>
+        <h3>Chronic kidney disease risk model</h3>
+        <p><b>Problem:</b> Identify health plan members at risk of chronic kidney disease early enough to act.</p>
+        <p style="margin-top:10px"><b>Approach:</b> Led development of a random forest model, validated with lift and gain charts, confusion matrix, true positive rate and ROC AUC, then scored a new population.</p>
+        <div class="outcome"><b>Result:</b> 35% gain in the first two deciles when identifying at-risk members.<br><small>Python &middot; random forest &middot; model validation</small></div></div>
+      <div class="card"><span class="tag">Credit risk &middot; Financial services</span>
+        <h3>Credit policy and score threshold analysis</h3>
+        <p><b>Problem:</b> Could further tuning of a bureau score threshold improve lending decisions?</p>
+        <p style="margin-top:10px"><b>Approach:</b> Analysed how well the score separated good from bad customers across its bands, then built a stage-by-stage funnel analysis to compare acquisition channels.</p>
+        <div class="outcome"><b>Result:</b> Showed the score did not rank-order risk in the lower bands, so tuning would not help, and recommended building a new risk model.<br><small>Python &middot; SQL &middot; risk analytics</small></div></div>
+      <div class="card"><span class="tag">Generative AI &middot; Insight</span>
+        <h3>Customer feedback analysis with LLMs</h3>
+        <p><b>Problem:</b> Thousands of free-text customer comments were hard to analyse at scale.</p>
+        <p style="margin-top:10px"><b>Approach:</b> Used GPT-4o-mini to summarise and categorise comments, refined prompts iteratively, and built a multi-agent SQL assistant (generator, executor, debugger, presenter) so business owners could query the data in plain language.</p>
+        <div class="outcome"><b>Result:</b> Categorisation accuracy improved from 60% to 70% through prompt refinement.<br><small>GPT-4o-mini &middot; prompt engineering &middot; multi-agent design</small></div></div>
+      <div class="card"><span class="tag">Analytics &middot; BI</span>
+        <h3>Underwriting dashboard in Tableau</h3>
+        <p><b>Problem:</b> Underwriters needed faster access to the right data to make decisions.</p>
+        <p style="margin-top:10px"><b>Approach:</b> Led a team of three to turn client requirements into efficient SQL and a clear Tableau dashboard built around decision-driving KPIs.</p>
+        <div class="outcome"><b>Result:</b> 20% faster data retrieval and 30% faster decisions.<br><small>Tableau &middot; SQL &middot; KPI design</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="demos">
+  <div class="wrap">
+    <span class="eyebrow">Live demos</span>
+    <h2>Interactive dashboards you can try</h2>
+    <p class="lead">Four showcase projects that show the kind of solution I can build for you. They are not real client projects: each uses demonstration data to prove a type of problem is solvable, and the same approach can be applied to your own data.</p>
+    <div class="demo-grid">
+      <article class="card demo">
+        <a class="shot" href="https://clinical-analytics.onrender.com/" target="_blank" rel="noopener" aria-label="Open Clinic Operations Analytics live demo"><span class="ribbon">Showcase project</span><img src="images/clinical-demo.png" alt="Clinic Operations Analytics dashboard" loading="lazy"></a>
+        <div class="body">
+          <span class="tag">Healthcare analytics</span>
+          <h3>Clinic Operations Analytics</h3>
+          <p>Explore patient volume by hour and weekday, set a wait-time target, and see how waiting relates to patient experience. A built-in model check reports honestly when prediction is <em>not</em> supported by the data.</p>
+          <p class="could"><b>For your business:</b> Operational dashboards for clinics, hospitals or contact centres, plus clear, honest answers on what your data can and cannot predict.</p>
+          <div class="stack"><span>Python</span><span>Plotly Dash</span><span>pandas</span><span>scikit-learn</span></div>
+          <div class="actions"><a class="btn sm" href="https://clinical-analytics.onrender.com/" target="_blank" rel="noopener">Open live demo &#8599;</a><small>Opens in a new tab</small></div>
+        </div>
+      </article>
+      <article class="card demo">
+        <a class="shot" href="https://manufacture-spc-dashboard.onrender.com/" target="_blank" rel="noopener" aria-label="Open Process Monitoring (SPC) Dashboard live demo"><span class="ribbon">Showcase project</span><img src="images/spc-demo.png" alt="Process Monitoring SPC dashboard" loading="lazy"></a>
+        <div class="body">
+          <span class="tag">Process monitoring</span>
+          <h3>Process Monitoring (SPC) Dashboard</h3>
+          <p>A simulated live production feed with control charts, three run-rule alarms, process capability (Cp, Cpk, Ppk) and an exception log. Set your own specification limits and watch capability update.</p>
+          <p class="could"><b>For your business:</b> Live monitoring and early-warning alerts for manufacturing, laboratory or any process data, so problems are caught before they cost you.</p>
+          <div class="stack"><span>Python</span><span>Plotly Dash</span><span>Statistical process control</span></div>
+          <div class="actions"><a class="btn sm" href="https://manufacture-spc-dashboard.onrender.com/" target="_blank" rel="noopener">Open live demo &#8599;</a><small>Opens in a new tab</small></div>
+        </div>
+      </article>
+      <article class="card demo">
+        <a class="shot" href="https://nlp-analytics.onrender.com/" target="_blank" rel="noopener" aria-label="Open Customer Complaints Analytics live demo"><span class="ribbon">Showcase project</span><img src="images/nlp-demo.png" alt="Customer Complaints Analytics dashboard" loading="lazy"></a>
+        <div class="body">
+          <span class="tag">NLP and text analytics</span>
+          <h3>Customer Complaints Analytics</h3>
+          <p>Text analytics on 18,000+ consumer complaints about financial firms: volume trend, a transparent keyword-based theme tracker, frequent words, a topic map and a two-company comparison.</p>
+          <p class="could"><b>For your business:</b> Turning complaints, reviews or call notes into themes and trends, for example to support conduct and Consumer Duty monitoring.</p>
+          <div class="stack"><span>Python</span><span>Plotly Dash</span><span>NLP</span><span>LDA topics</span></div>
+          <div class="actions"><a class="btn sm" href="https://nlp-analytics.onrender.com/" target="_blank" rel="noopener">Open live demo &#8599;</a><small>Opens in a new tab</small></div>
+        </div>
+      </article>
+      <article class="card demo">
+        <a class="shot" href="https://image-enhancing.onrender.com/" target="_blank" rel="noopener" aria-label="Open Image Enhancing Lab live demo"><span class="ribbon">Showcase project</span><img src="images/enhancing-demo.png" alt="Image Enhancing Lab dashboard" loading="lazy"></a>
+        <div class="body">
+          <span class="tag">Image analytics</span>
+          <h3>Image Enhancing Lab</h3>
+          <p>Enlarge an image four ways, then test the methods: the app shrinks it, restores it and scores each result against the original with PSNR and SSIM. Includes a note on where AI upscaling can mislead.</p>
+          <p class="could"><b>For your business:</b> Image-quality checks and independent evaluation of AI imaging tools before you rely on them.</p>
+          <div class="stack"><span>Python</span><span>Plotly Dash</span><span>Pillow</span><span>PSNR / SSIM</span></div>
+          <div class="actions"><a class="btn sm" href="https://image-enhancing.onrender.com/" target="_blank" rel="noopener">Open live demo &#8599;</a><small>Opens in a new tab</small></div>
+        </div>
+      </article>
+    </div>
+    <p class="note"><b>Good to know:</b> these are showcases, not real engagements. They use demonstration data, so no real client, patient or production data appears. They are adapted from Plotly's open-source sample apps (MIT licence) and extended or rebuilt by me. The demos run on free hosting, so the first visit after a quiet period can take up to a minute to wake up.</p>
+    <div class="demo-cta"><span>Have a similar problem? A focused prototype on your own data is a low-risk first step.</span><a class="btn" href="#contact">Discuss your project</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="photo" role="img" aria-label="Pawel Sogra monogram">PS</div><!-- TODO: replace with a professional headshot -->
+    <div>
+      <span class="eyebrow">About</span>
+      <h2>Hi, I'm Pawel.</h2>
+      <p>I'm a data science and AI consultant with 9 years of experience in predictive modelling, healthcare analytics and applied AI, including GenAI chatbots, agentic AI solutions, SQL optimisation tools and business intelligence dashboards. I've delivered measurable impact at Optum Global Solutions and, most recently, as a senior analytics and data science lead at Gain Credit.</p>
+      <p>I hold an MSc in Applied Statistics and Informatics and a dual B.Tech + M.Tech in Mechanical Engineering, both from IIT Bombay, and I'm a Certified Prompt Engineer.</p>
+      <p>I care about work that ships: models that are validated and monitored, AI systems that are testable and auditable, and handovers that leave your team stronger. Because I understand FCA expectations, I can help you move faster without creating regulatory risk.</p>
+      <a class="btn" href="#contact">Work with me</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2>Common questions</h2>
+    <details><summary>How are engagements structured?</summary><p>Day-rate, fixed-scope projects, or a retainer. We agree this after an initial scoping call.</p></details>
+    <details><summary>Do you work remotely?</summary><p>Yes. I work remotely with teams in the UK and beyond, and can join key meetings on site when it helps.</p></details>
+    <details><summary>How do you handle data security and confidentiality?</summary><p>I work under NDA, follow your data-handling policies, and can work inside your environment so sensitive data never leaves it.</p></details>
+    <details><summary>Can you work with our existing team and tools?</summary><p>Yes. I'm tool-flexible (Python, SQL and the major cloud and LLM platforms) and focus on fitting into your stack.</p></details>
+    <details><summary>How quickly can you start?</summary><p>Availability is shown at the top of the page. Get in touch and I'll confirm a start date.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2>Let's talk about your project</h2>
+    <p class="lead">Tell me a little about what you're trying to achieve and I'll reply within one working day. Based in Goa, India; working remotely with teams in the UK and beyond.</p>
+    <div class="cgrid" style="margin-top:36px">
+      <!-- Opens the visitor's email app. Swap for Formspree/Netlify Forms later for a true form. -->
+      <form id="f">
+        <div><label for="n">Name</label><input id="n" required></div>
+        <div><label for="e">Email</label><input id="e" type="email" required></div>
+        <div><label for="t">I'm interested in</label>
+          <select id="t"><option>Predictive modelling</option><option>Analytics</option><option>Generative AI</option><option>Agentic AI</option><option>Not sure yet</option></select></div>
+        <div><label for="m">Message</label><textarea id="m" required></textarea></div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <div class="links">
+        <a href="mailto:pawelsogra10@gmail.com">pawelsogra10@gmail.com</a>
+        <a href="https://www.linkedin.com/in/pawel-sogra-0468b914/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="y"></span> Pawel Sogra. All rights reserved.<div class="flinks"><a href="#demos">Live demos</a><a href="#work">Selected work</a><a href="mailto:pawelsogra10@gmail.com">Email</a><a href="https://www.linkedin.com/in/pawel-sogra-0468b914/" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var v=function(i){return document.getElementById(i).value};
+  var body="Name: "+v('n')+"\nEmail: "+v('e')+"\nInterested in: "+v('t')+"\n\n"+v('m');
+  location.href="mailto:pawelsogra10@gmail.com?subject="+encodeURIComponent("Enquiry from website: "+v('t'))+"&body="+encodeURIComponent(body);
+});
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav ul a[href^="#"]:not(.btn)'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active')});var a=map[e.target.id];if(a)a.classList.add('active')}
+  })},{rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+})();
+</script>
+</body>
+</html>
