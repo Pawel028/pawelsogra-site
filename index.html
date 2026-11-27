@@ -63,6 +63,8 @@ nav a:hover{color:var(--ink)}
 .grid{display:grid;gap:22px;margin-top:40px}
 .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.services-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.services-grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px}
 .card p{color:var(--ink2);font-size:.97rem}
 .card ul{margin:14px 0 0 18px;color:var(--ink2);font-size:.92rem}
@@ -81,6 +83,7 @@ nav a:hover{color:var(--ink)}
 /* about */
 .about{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start}
 .photo{aspect-ratio:4/5;border-radius:10px;background:linear-gradient(135deg,var(--navy),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:4rem}
+img.photo{display:block;width:100%;height:auto;object-fit:cover;object-position:50% 18%;background:none;box-shadow:0 12px 32px rgba(15,27,45,.14)}
 @media(max-width:760px){.about{grid-template-columns:1fr}.photo{max-width:260px}}
 .about p{margin-bottom:16px;color:var(--ink2)}
 
@@ -168,7 +171,7 @@ footer .flinks a:hover{color:var(--accent)}
 <main id="main"><span id="top"></span>
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow">Freelance Data Scientist &middot; Available for new engagements</span>
+    <span class="eyebrow">Data Scientist &middot; Available for new engagements</span>
     <h1>Predictive models and AI agents that <em>work in production</em>, and that stakeholders can trust.</h1>
     <p class="lead">I help healthcare and life sciences teams turn data into decisions: from predictive modelling and analytics to GenAI and agentic AI systems that are accurate, explainable and built to be validated and monitored.</p>
     <div class="cta">
@@ -184,7 +187,7 @@ footer .flinks a:hover{color:var(--accent)}
       <span><b>MSc</b> Applied Statistics, IIT Bombay</span>
       <span><b>Certified</b> Prompt Engineer</span>
       <span><b>Ex</b> Optum Global Solutions</span>
-      <span><b>Remote</b> with UK and global teams</span>
+      <span><b>Remote</b> with global teams</span>
     </div>
   </div>
 </section>
@@ -201,7 +204,7 @@ footer .flinks a:hover{color:var(--accent)}
     <span class="eyebrow">Services</span>
     <h2>Four ways I can help</h2>
     <p class="lead">Engagements range from a two-week proof of concept to embedded, multi-month delivery alongside your team.</p>
-    <div class="grid g2">
+    <div class="grid services-grid">
       <div class="card"><span class="num">01</span><h3>Predictive modelling</h3>
         <p>Risk, propensity, churn, demand and outcome models, built with rigorous validation and monitored after launch.</p>
         <ul><li>Clinical risk, claims and member-outcome models</li><li>Customer and patient-level outcome prediction</li><li>Model validation, drift monitoring, documentation</li></ul></div>
@@ -346,12 +349,12 @@ footer .flinks a:hover{color:var(--accent)}
 
 <section id="about">
   <div class="wrap about">
-    <div class="photo" role="img" aria-label="Pawel Sogra monogram">PS</div><!-- TODO: replace with a professional headshot -->
+    <img class="photo" src="images/pawel-sogra.jpg" alt="Portrait of Pawel Sogra, data scientist and AI consultant" width="800" height="800" loading="lazy">
     <div>
       <span class="eyebrow">About</span>
       <h2>Hi, I'm Pawel.</h2>
       <p>I'm a data science and AI consultant with 9 years of experience in predictive modelling, healthcare analytics and applied AI, including GenAI chatbots, agentic AI solutions, SQL optimisation tools and business intelligence dashboards. I've delivered measurable impact at Optum Global Solutions across healthcare analytics, predictive modelling and applied AI.</p>
-      <p>I hold an MSc in Applied Statistics and Informatics and a dual B.Tech + M.Tech in Mechanical Engineering, both from IIT Bombay, and I'm a Certified Prompt Engineer.</p>
+      <p>I hold an MSc in Applied Statistics and Informatics and a dual B.Tech + M.Tech in Mechanical Engineering, both from IIT Bombay.</p>
       <p>I care about work that ships: models that are validated and monitored, AI systems that are testable and auditable, and handovers that leave your team stronger. Because I've worked with sensitive healthcare data, I build with validation, privacy and auditability in mind, so you can move faster with confidence.</p>
       <a class="btn" href="#contact">Work with me</a>
     </div>
